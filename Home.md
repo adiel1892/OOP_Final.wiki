@@ -2,6 +2,7 @@ Welcome to the OOP_Final wiki!
 ## Our Grades
 
 |Case|Moves|Grade|
+|----|-----|-----|
 |0   |138   |79  |
 |1   |   274|109 |
 |2   |   136|100 |
